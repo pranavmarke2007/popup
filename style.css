@@ -1,0 +1,50 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;   
+    align-items: center; 
+    position: relative;      
+}
+.pop{
+    display: none;
+   position: absolute;
+   left:50%;
+   top: 0px;
+   transform: translateX(-50%) ;
+    background-color: rgb(255, 255, 255);
+    width: 2vh;
+    height: 2vh;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 5vh;
+    animation: popupanimation cubic-bezier(0.42, 0, 0, 0.89) 1s 1 forwards;
+    
+}
+
+@keyframes popupanimation {
+    from{
+        color: white;
+        width: 2vh;
+        height: 2vh;
+        top: 0px;
+        background-color: rgb(255, 255, 255);
+    }
+    to{
+        color: black;
+        width: 35vh;
+        height: 20vh;
+        top: 50%;
+        transform: translate(-50%,-50%);
+       background-color: rgb(98, 206, 27);
+    }
+
+}
+
+.button:hover{
+    cursor: pointer;
+}
